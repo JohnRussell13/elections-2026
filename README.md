@@ -18,8 +18,6 @@ Every model has the same interface and is backtested the same way: leave one pas
 
 After the election I tested one more model: a pooled continuous-time AR(1) (Ornstein–Uhlenbeck) on the logit deviation from a typical election day. At 9h it forecast 69.1%; the final turnout was 69.1%. It stayed within about 1.5 points all day, and the result was inside its 80% band at every hour. This was a test after the fact, not a live forecast.
 
-![Model comparison](charts/model_compare.png)
-
 ## Run
 
 ```
