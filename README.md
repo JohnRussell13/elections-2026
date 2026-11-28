@@ -16,7 +16,9 @@ Every model has the same interface and is backtested the same way: leave one pas
 
 ## Result
 
-After the election I tested one more model: a pooled continuous-time AR(1) (Ornstein–Uhlenbeck) on the logit deviation from a typical election day. At 9h it forecast 69.1%; the final turnout was 69.1%. It stayed within about 1.5 points all day, and the result was inside its 80% band at every hour. This was a test after the fact, not a live forecast.
+After the election I tested one more model, `model_ar.py`: a pooled continuous-time AR(1) (Ornstein–Uhlenbeck) on the logit deviation from a typical election day. From the readings up to 11h it forecast around 69% (80% band 65–73%); the final turnout was 68.89%. In the leave-one-out backtest on 11 past elections, its error at 11h was 3.9 points. This was a test after the fact, not a live forecast.
+
+![AR(1) forecast from the readings up to 11h](charts/model_ar1.png)
 
 ## Run
 
